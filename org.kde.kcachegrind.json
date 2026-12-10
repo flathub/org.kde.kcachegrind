@@ -28,8 +28,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://gitlab.com/graphviz/graphviz/-/archive/16.1.0/graphviz-16.1.0.tar.bz2",
-                    "sha256": "f6ae3cafc0c4778bb1eaf6f1ee7cd0410208089b239099186f87cf04f60cc5d4",
+                    "url": "https://gitlab.com/graphviz/graphviz/-/archive/16.1.3/graphviz-16.1.3.tar.bz2",
+                    "sha256": "bf89c809b144a35ef4241ed4ed9e97104d3e116fedc92c0e52319b2abfde1a24",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1249,
@@ -45,8 +45,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kcachegrind-26.08.3.tar.xz",
-                    "sha256": "e402e384dffbcf9fee583716ef6b9a788be4421988fee9cc8da1b178b9962a37",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kcachegrind-26.12.0.tar.xz",
+                    "sha256": "51fa9ee671df8a92efedb343dbcd3ba17dbf060b4d0831bfcda9fe63ec56e028",
                     "x-checker-data": {
                         "is-main-source": true,
                         "type": "anitya",
